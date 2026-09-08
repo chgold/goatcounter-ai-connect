@@ -1,0 +1,13 @@
+{
+  "name": "goatcounter-ai-connect",
+  "version": "1.0.0",
+  "description": "GoatCounter AI Connect — privacy web-analytics tools: count pageview, total stats, hits/paths, browser/system/location/referrer breakdowns, list paths, export, me. Servio Protocol sidecar over the GoatCounter REST API.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["goatcounter", "analytics", "web-analytics", "privacy", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/goatcounter-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
