@@ -1,9 +1,12 @@
 {
   "name": "goatcounter-ai-connect",
-  "version": "1.0.0",
-  "description": "GoatCounter AI Connect — privacy web-analytics tools: count pageview, total stats, hits/paths, browser/system/location/referrer breakdowns, list paths, export, me. Servio Protocol sidecar over the GoatCounter REST API.",
+  "version": "2.0.0",
+  "description": "GoatCounter AI Connect - Goldnat Servio sidecar for GoatCounter: read-only tools over the REST API v0 (totals, top pages, one page over time, referrers, browsers, systems, countries, languages, screen sizes, campaigns) with a read-only API token, an operator hide-list of paths and redaction of paths, titles and referrers. OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
   "keywords": ["goatcounter", "analytics", "web-analytics", "privacy", "ai", "mcp", "servio"],
   "author": "Gold Technology",
   "license": "MIT",
